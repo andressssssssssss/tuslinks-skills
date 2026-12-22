@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tuslinks"
+  short_description: "Consulta funciones, combina accesos y crea sitios en Tuslinks"
+  default_prompt: "Usa $tuslinks para crear mi sitio completo. Aprovecha mi web si ya tengo una. Pregúntame de una en una las cosas que falten sobre mi negocio, marca, colores, contactos y redes. Prepara los textos, el diseño y los enlaces, comprueba el resultado y entrégame los archivos para Tuslinks."
