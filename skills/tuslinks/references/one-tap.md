@@ -1,5 +1,7 @@
 # One Tap desde HTML
 
+**Si pide contraseña.** Todas las páginas y los recursos de un mismo ZIP comparten el acceso. Para una portada pública y una lección con clave, entrega la lección y sus recursos aparte. Consulta accesos.md para ver los dos ejemplos antes de escribir el HTML.
+
 1. Decide qué requiere Tuslinks. Conserva enlaces HTTPS normales si ya resuelven la tarea.
 2. Declara un único bloque de configuración en la portada. Ejemplo mínimo de recepción.
 
@@ -8,7 +10,7 @@
 <a href="./_tl/entrega">Enviar tarea</a>
 ```
 
-El script va en head y el enlace en body. Antes de publicar confirma que el titular quiere abrir la recepción. Prueba solo con un archivo ficticio autorizado.
+El script va en head y el enlace en body. Antes de publicar confirma que el titular quiere abrir la recepción. Quien tenga el enlace directo de recepción puede enviar archivos aunque el sitio tenga contraseña. Ocultar el botón no cierra la recepción. Prueba solo con un archivo ficticio autorizado.
 3. Para el listado rápido consulta capacidades.md. Para cambiar la presentación consulta botones.md. Para separar alumnos y materiales consulta accesos.md.
 
 ## Cómo preparar las funciones de Tuslinks
@@ -25,7 +27,7 @@ Si llegaste al límite de direcciones nuevas en 24 horas, abre «Mis direcciones
 
 ### Formato que lee Tuslinks
 
-En la portada elegida, dentro de head, incluye un solo bloque como el siguiente. Es JSON estricto, sin comentarios ni claves repetidas. Omite secciones vacías, opciones descartadas y campos desconocidos. Todo el archivo es público, incluidos enlaces y etiquetas. No incrustes secretos, correos de alumnos, comprobantes, material restringido ni identificadores de cuenta. Para texto dinámico escapa < como \u003c dentro del JSON.
+En la portada elegida, dentro de head, incluye un solo bloque como el siguiente. Es JSON estricto, sin comentarios ni claves repetidas. Omite secciones vacías, opciones descartadas y campos desconocidos. Quien tenga acceso a la página podrá leer todo su HTML, incluidos enlaces y etiquetas. No incrustes secretos, correos de alumnos, comprobantes, material restringido ni identificadores de cuenta. Para texto dinámico escapa < como \u003c dentro del JSON.
 
 Ejemplo parcial de academia con publicación, medición, correo y alias solicitado. Va antes del cierre de head, que ya incluye el ejemplo. Usa mail solo si «Correos autorizados» está disponible. Si falta, propone password únicamente si el titular acepta una clave compartida. Sustituye los destinos de muestra por los confirmados, adapta los textos y elimina todo lo que no se pidió. Nunca entregues dominios de ejemplo.
 
@@ -113,6 +115,6 @@ Un solo dato inválido puede descartar toda su sección, incluso otras conexione
 
 1. Prueba el borrador. La demo no resuelve las rutas _tl/ ni crea alias. Si el objetivo es solo una demo, usa enlaces directos en su lugar. En la demo busca el dominio o «Enlaces» de la cabecera para abrir un destino externo. No ofrezcas material privado en la demo pública.
 
-2. Para conectar recursos nuevos, el titular revisa «Publicar» y los accesos. En «Botones de tu página» revisa cada destino. Para una dirección corta elige «Crear en Enlaces al publicar» o reutiliza un enlace compatible. Si el alias está ocupado, cámbialo o deja que Tuslinks lo genere. Si eliges «Publicar sin conectar», ese botón quedará sin destino. Revisa los adjuntos y confirma «Publicar sitio» o «Publicar cambios». Obtén las direcciones definitivas en Enlaces. Comprueba cada una después de publicar. Si algo no coincide, conserva el borrador. Corrige la propuesta en Studio → Código y archivos o pide al asistente un archivo corregido. Guarda otra versión y revisa la demo o la publicación antes de actualizarla.
+2. Para conectar recursos nuevos, el titular revisa «Publicar» y los accesos. Abre cada función por su nombre para revisar el destino. Para una dirección corta elige «Crear en Enlaces al publicar» o reutiliza un enlace compatible. Si el alias está ocupado, cámbialo o deja que Tuslinks lo genere. Si eliges «Publicar sin conectar», ese botón quedará sin destino. Revisa los adjuntos y confirma «Publicar sitio» o «Publicar cambios». Obtén las direcciones definitivas en Enlaces. Comprueba cada una después de publicar. Si algo no coincide, conserva el borrador. Corrige la propuesta en Studio → Código y archivos o pide al asistente un archivo corregido. Guarda otra versión y revisa la demo o la publicación antes de actualizarla.
 
-3. Para cursos de pago en el área privada usa private con mail cuando necesites retirar permisos individuales y el correo esté habilitado. Empieza con el correo del titular en el formulario si aún no hay alumnos. Si el acceso por correo está habilitado y has comprobado el pago en tu proveedor, abre Mis sitios → Contenido privado → Quién puede entrar → Correos autorizados. Añade el correo del alumno sin quitar los anteriores y pulsa «Guardar cambios». Para retirar un acceso, quita solo ese correo. Si es el único de la lista, sustitúyelo por uno que controles tú. Una lista vacía se rechaza y el permiso anterior sigue vigente. Pulsa «Guardar cambios», espera la confirmación y vuelve a abrir la lista para comprobarla. Al guardar un cambio se cierran las sesiones anteriores. Comprueba que el alumno retirado ya no pueda entrar. Verifica el rechazo antes del alta, la entrada autorizada y la retirada. Si necesita gestionar alumnos dentro de la web, valora una plataforma de cursos.
+3. Para retirar accesos individuales a un curso de pago, usa `publication.private.access` con `mail` si hay correo disponible. En `actions` declara el botón con `kind` igual a `private`, sin `access`. Empieza con el correo del titular en el formulario si aún no hay alumnos. Si el acceso por correo está habilitado y has comprobado el pago en tu proveedor, abre Mis sitios → Contenido privado → Quién puede entrar → Correos autorizados. Añade el correo del alumno sin quitar los anteriores y pulsa «Guardar cambios». Para retirar un acceso, quita solo ese correo. Si es el único de la lista, sustitúyelo por uno que controles tú. Una lista vacía se rechaza y el permiso anterior sigue vigente. Pulsa «Guardar cambios», espera la confirmación y vuelve a abrir la lista para comprobarla. Al guardar un cambio se cierran las sesiones anteriores. Comprueba que el alumno retirado ya no pueda entrar. Verifica el rechazo antes del alta, la entrada autorizada y la retirada. Si necesita gestionar alumnos dentro de la web, valora una plataforma de cursos.

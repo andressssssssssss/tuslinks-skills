@@ -43,6 +43,7 @@
 ## [Ajustes desde tu HTML](https://tuslinks.co/manual/ajustes)
 
 - ¿Qué puedo pedirle a mi asistente?
+- ¿La contraseña protege todo el sitio o solo una página?
 - 1. Revisa el borrador y la demo
 - 2. Confirma lo que vas a publicar
 - 3. Prueba una academia con reservas
@@ -190,7 +191,7 @@ Si aparece la opción de recibir avisos de la colección, el visitante decide si
 
 En Studio revisa la página en edición, los archivos del ZIP y la página de error. Para un PDF compatible, prueba Más opciones → PDF → Editar texto. Para Office o un PDF escaneado edita el original y usa «Cambiar archivo». Comprueba que la descarga no revele notas o datos que no quieres publicar.
 
-Publicar «Añadir documentos» transforma el PDF en colección y deja de funcionar su descarga directa anterior. Si debes conservar ambas, usa Gestionar → Duplicar antes del cambio y comprueba que tienes espacio, lugar para el borrador y otro cupo para publicar la copia. Para conservar portada y descripciones guarda la copia .tuslinks cuando se ofrezca. El ZIP de la colección contiene los originales.
+Publicar «Añadir documentos» transforma el PDF en colección y deja de funcionar su descarga directa anterior. Para conservar el enlace de descarga que ya compartiste, deja el PDF original publicado. Antes de añadir documentos, usa Gestionar → Duplicar y convierte solo la copia en colección. La copia tendrá otra dirección y otro QR. Necesitas espacio, un lugar para el borrador y otro cupo para publicarla. Para conservar portada y descripciones guarda la copia .tuslinks cuando se ofrezca. El ZIP de la colección contiene los originales.
 
 Prueba como visitante el enlace antiguo, las páginas interiores, el QR y una descarga. Si cambiaste una ruta, corrige los enlaces que apuntaban a ella. Conservar la dirección principal no conserva por sí solo cada ruta.
 
@@ -312,7 +313,7 @@ Para tu asistente, elige la versión en Studio y descarga la web multipágina co
 
 «Duplicar» parte del último borrador guardado. «Restaurar versión» recupera el contenido elegido. En ambos casos revisa por separado material privado, permisos, entregas y destinos en Ajustes de publicación. No supongas que vuelven a la fecha de la versión. Antes de borrar versiones exporta los informes que necesites y guarda las notas pertinentes.
 
-En «Botones de tu página», «Publicar sin conectar» permite quitar una conexión sin borrar su recurso. Quitar el botón o pausar el sitio no basta para cerrar la recepción. Usa «Cerrar enlace» y prueba la dirección directa. Si pegaste el enlace anterior en tu HTML, reemplázalo. Si conectaste el botón al publicar, ve a «Editar» y abre «Ajustes de publicación» o «Publicar». En «Botones de tu página» elige «Usar la recepción abierta». Revisa el borrador antes de publicar los cambios.
+Abre la función por su nombre y usa «Desactivar función» o «Publicar sin conectar» para quitar la conexión sin borrar su recurso. Quitar el botón o pausar el sitio no basta para cerrar la recepción. Usa «Cerrar enlace» y prueba la dirección directa. Si pegaste el enlace anterior en tu HTML, reemplázalo. Si conectaste el botón al publicar, ve a «Editar» y abre «Ajustes de publicación» o «Publicar». En «Botones de tu página» elige «Usar la recepción abierta». Revisa el borrador antes de publicar los cambios.
 
 ## ¿Qué debo conservar antes de una mudanza o una reducción de cupos?
 

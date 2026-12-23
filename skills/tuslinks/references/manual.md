@@ -60,7 +60,7 @@ Si aparece la opción de recibir avisos de la colección, el visitante decide si
 
 En Studio revisa la página en edición, los archivos del ZIP y la página de error. Para un PDF compatible, prueba Más opciones → PDF → Editar texto. Para Office o un PDF escaneado edita el original y usa «Cambiar archivo». Comprueba que la descarga no revele notas o datos que no quieres publicar.
 
-Publicar «Añadir documentos» transforma el PDF en colección y deja de funcionar su descarga directa anterior. Si debes conservar ambas, usa Gestionar → Duplicar antes del cambio y comprueba que tienes espacio, lugar para el borrador y otro cupo para publicar la copia. Para conservar portada y descripciones guarda la copia .tuslinks cuando se ofrezca. El ZIP de la colección contiene los originales.
+Publicar «Añadir documentos» transforma el PDF en colección y deja de funcionar su descarga directa anterior. Para conservar el enlace de descarga que ya compartiste, deja el PDF original publicado. Antes de añadir documentos, usa Gestionar → Duplicar y convierte solo la copia en colección. La copia tendrá otra dirección y otro QR. Necesitas espacio, un lugar para el borrador y otro cupo para publicarla. Para conservar portada y descripciones guarda la copia .tuslinks cuando se ofrezca. El ZIP de la colección contiene los originales.
 
 Prueba como visitante el enlace antiguo, las páginas interiores, el QR y una descarga. Si cambiaste una ruta, corrige los enlaces que apuntaban a ella. Conservar la dirección principal no conserva por sí solo cada ruta.
 
@@ -182,7 +182,7 @@ Para tu asistente, elige la versión en Studio y descarga la web multipágina co
 
 «Duplicar» parte del último borrador guardado. «Restaurar versión» recupera el contenido elegido. En ambos casos revisa por separado material privado, permisos, entregas y destinos en Ajustes de publicación. No supongas que vuelven a la fecha de la versión. Antes de borrar versiones exporta los informes que necesites y guarda las notas pertinentes.
 
-En «Botones de tu página», «Publicar sin conectar» permite quitar una conexión sin borrar su recurso. Quitar el botón o pausar el sitio no basta para cerrar la recepción. Usa «Cerrar enlace» y prueba la dirección directa. Si pegaste el enlace anterior en tu HTML, reemplázalo. Si conectaste el botón al publicar, ve a «Editar» y abre «Ajustes de publicación» o «Publicar». En «Botones de tu página» elige «Usar la recepción abierta». Revisa el borrador antes de publicar los cambios.
+Abre la función por su nombre y usa «Desactivar función» o «Publicar sin conectar» para quitar la conexión sin borrar su recurso. Quitar el botón o pausar el sitio no basta para cerrar la recepción. Usa «Cerrar enlace» y prueba la dirección directa. Si pegaste el enlace anterior en tu HTML, reemplázalo. Si conectaste el botón al publicar, ve a «Editar» y abre «Ajustes de publicación» o «Publicar». En «Botones de tu página» elige «Usar la recepción abierta». Revisa el borrador antes de publicar los cambios.
 
 ### ¿Qué debo conservar antes de una mudanza o una reducción de cupos?
 
@@ -205,7 +205,7 @@ Si tienes renovación, gestiona su cancelación en Cupos y pagos y verifica el e
 
 ### ¿Cómo uso la skill de Tuslinks?
 
-En el manual interactivo, abre «Crear con tu IA» y pulsa «Copiar skill». Pega el texto completo en tu chat y cuenta qué quieres conseguir. Si el navegador impide copiar, selecciona el texto en «Leer instrucciones» y cópialo. También puedes adjuntar el ZIP con la skill y el manual si tu asistente admite archivos.
+En el manual interactivo, abre «Crear con tu IA» y pulsa «Copiar skill». Pega el texto completo en tu chat y cuenta qué quieres conseguir. Si al pegar falta la guía, abre «Leer instrucciones», pulsa «Seleccionar todo» y usa Copiar en tu dispositivo. También puedes adjuntar el ZIP con la skill y el manual si tu asistente admite archivos.
 
 Puedes empezar con «Quiero una web para mi pastelería y recibir pedidos por WhatsApp». No necesitas saber programar ni conectar tu cuenta de Tuslinks.
 
@@ -256,7 +256,17 @@ Abre el botón como visitante y reserva una hora de prueba. En tu panel comprueb
 
 Describe el resultado en tus palabras. Por ejemplo, «Quiero mostrar mis clases, recibir reservas en mi agenda y dejar las lecciones solo a quienes yo autorice». Pídele que use la skill de Tuslinks y te entregue la web y el material privado por separado.
 
-El archivo puede traer propuestas para la demo, la publicación, los botones y la medición. Subirlo no publica nada ni activa servicios. Los controles manuales siguen disponibles. No incluyas contraseñas, listas de alumnos ni documentos privados en tu página o su ZIP.
+El archivo puede proponer ajustes para la demo, la publicación, los botones y la medición. Subirlo no publica nada ni activa servicios. Los controles manuales siguen disponibles. Nunca incluyas contraseñas ni listas de alumnos en los archivos. Mantén el material privado fuera del paquete público.
+
+### ¿La contraseña protege todo el sitio o solo una página?
+
+Todas las páginas y los recursos de un mismo ZIP comparten el acceso. Para una portada pública y una lección con clave, entrega la lección y sus recursos aparte.
+
+Para todo el sitio, en «Publicar» pulsa «Continuar» o abre «Acceso al sitio» si aparece «Contraseña · Por completar». Comprueba «Con contraseña», escribe la clave en «Contraseña del enlace» y pulsa «Confirmar acceso y seguir» cuando aparezca.
+
+Para la lección con clave, en «Publicar» abre la función por su nombre o pulsa «Continuar» si es la única decisión pendiente. Elige «Añadir contenido privado» y adjunta la lección en «Elegir archivos». En «Quién puede entrar», comprueba «Tu HTML propone acceso con contraseña». Introduce la clave en «Contraseña del contenido» y pulsa «Guardar y seguir» o «Guardar y volver».
+
+One Tap lee la propuesta de acceso del HTML de portada. Subir un ZIP por sí solo no activa ninguna contraseña. El titular crea la clave de 15 a 256 caracteres en Tuslinks y confirma la publicación. Nunca pidas la clave en el chat ni la escribas en los archivos.
 
 ### 1. Revisa el borrador y la demo
 
@@ -270,11 +280,11 @@ En el laboratorio, abre un aviso o una conexión y busca «Mostrar botón». Int
 
 Para un sitio nuevo necesitas cupo y dirección. Abre «Publicar». Revisa la dirección, quién podrá entrar, la bienvenida, la visibilidad en buscadores y cualquier fecha de pausa en hora de Colombia. Ocultar el sitio a buscadores no restringe la entrada. Revisa también la página de error del paquete en Studio.
 
-En la primera publicación con varias conexiones, acepta los enlaces y QR recomendados o pulsa «Ver y editar destinos». «Continuar sin conexiones» conserva los enlaces directos. Decide cada permiso opcional o pulsa «Ahora no». En «Personalizar», abre las funciones configuradas, desactivadas o por decidir y elige una para editarla. Al desactivar un enlace se desactiva también su QR. En «Revisar publicación» comprueba qué botones quedarán sin destino y cambia las opciones que quieras. El aviso y la fecha propuesta requieren «Usar aviso» y «Usar fecha».
+Las conexiones sugeridas aún no están activas. Elige si quieres usarlas juntas o revisarlas una por una. Para cambiar una, ábrela por su nombre. Revisa cada decisión pendiente o pulsa «Ahora no». «Continuar sin conexiones» conserva los enlaces directos. En «Personalizar», abre las funciones configuradas, desactivadas o por decidir y elige una para editarla. Al desactivar un enlace se desactiva también su QR. En «Revisar publicación» comprueba qué botones quedarán sin destino y cambia las opciones que quieras. El aviso y la fecha propuesta requieren «Usar aviso» y «Usar fecha».
 
-En «Botones de tu página» revisa cada destino. Para una dirección corta elige «Crear en Enlaces al publicar» o reutiliza un enlace compatible. Si el alias está ocupado, cámbialo o deja que Tuslinks lo genere. Si eliges «Publicar sin conectar», ese botón quedará sin destino.
+Abre cada función por su nombre para revisar el destino. Para una dirección corta elige «Crear en Enlaces al publicar» o reutiliza un enlace compatible. Si el alias está ocupado, cámbialo o deja que Tuslinks lo genere. Si eliges «Publicar sin conectar», ese botón quedará sin destino.
 
-Para mostrar otra página selecciona un sitio abierto de tu cuenta. También puedes preparar una presentación, un QR o una recepción de archivos. Quien tenga el enlace de recepción podrá enviarte archivos que ocupan espacio. Revisa los permisos antes de abrirla.
+Para mostrar otra página selecciona un sitio abierto de tu cuenta. También puedes preparar una presentación, un QR o una recepción de archivos. Los envíos ocupan espacio. Quien tenga el enlace directo de recepción puede enviar archivos aunque el sitio tenga contraseña. Ocultar el botón no cierra la recepción. Revisa los permisos antes de abrirla.
 
 Confirma los destinos y pulsa «Publicar sitio» o «Publicar cambios». Abre el resultado como visitante. Para ajustes posteriores abre Studio → Ajustes de publicación. Las propuestas de un nuevo archivo no sustituyen por sí solas lo que ya configuraste.
 
@@ -300,13 +310,13 @@ Si tu proveedor permite instalar código al terminar una acción, puedes autoriz
 
 ### ¿Cómo vendo un curso y protejo los archivos con otra contraseña?
 
-Si vendes en otra web, un cupo basta para proteger el aula con la clave A y sus materiales con la clave B. Con una portada pública adicional en Tuslinks necesitas dos cupos. Cada publicación necesita una dirección y admite una sola área privada con permiso propio. Una subcarpeta del mismo paquete comparte el acceso del resto.
+Un cupo permite tener una portada pública con un aula privada, o un aula con clave A y materiales con clave B. Si necesitas los tres niveles en Tuslinks (portada pública, aula con A y materiales con B), usa dos publicaciones. Cada una necesita una dirección y admite una sola área privada con permiso propio.
 
 Comprueba tus cupos, direcciones y espacio. Una cuenta nueva no incluye publicación permanente. Mientras veas «Próximamente» no puedes contratar. Puedes guardar un borrador y revisar el diseño con una demo temporal. La entrega privada requiere una publicación.
 
 Un cupo con dos claves. En Mis sitios → Publicar → Acceso al sitio elige «Con contraseña» para el aula. Crea la clave A. Usa frases distintas de 15 a 256 caracteres para A y B. Mantén los materiales fuera del paquete de las clases.
 
-Si el HTML incluye un botón de acceso privado de Tuslinks, como titular conéctalo en «Botones de tu página» → «Añadir contenido privado». Si ya hay materiales, elige «Usar el contenido protegido actual» y revisa su permiso en Mis sitios → Contenido privado. Deja «Botón en tu página» en «Oculto» para evitar duplicarlo.
+Si el HTML incluye un botón de acceso privado de Tuslinks, abre la función por su nombre y elige «Añadir contenido privado». Si ya hay materiales, elige «Usar el contenido protegido actual» y revisa su permiso en Mis sitios → Contenido privado. Deja «Botón en tu página» en «Oculto» para evitar duplicarlo.
 
 Si el aula carece de ese botón, publícala primero con A. Como titular abre Mis sitios → Añadir contenido privado. En «Botón en tu página» cambia «Oculto» por una posición visible, por ejemplo «Encabezado».
 
@@ -751,7 +761,7 @@ En Mi cuenta → Privacidad y datos, «Descargar mis datos» genera un archivo J
 
 <!-- anexo técnico -->
 
-Diseña el botón dentro del HTML con el texto, los colores y la ubicación de la marca. Para abrir material privado desde la portada, usa `<a href="./_tl/material">Abrir materiales</a>` y declara `"material":{"kind":"private"}` en actions de tuslinks-config. En otras páginas ajusta la ruta relativa. El titular lo conecta al publicar en «Botones de tu página». Deja «Botón en tu página» en «Oculto» para que la barra no repita el acceso. La demo muestra el diseño, pero no conecta ese botón.
+Diseña el botón dentro del HTML con el texto, los colores y la ubicación de la marca. Para abrir material privado desde la portada, usa `<a href="./_tl/material">Abrir materiales</a>` y declara `"material":{"kind":"private"}` en actions de tuslinks-config. En otras páginas ajusta la ruta relativa. Al publicar, el titular abre la función por su nombre y elige el contenido privado. Deja «Botón en tu página» en «Oculto» para que la barra no repita el acceso. La demo muestra el diseño, pero no conecta ese botón.
 
 ## Cómo preparar las funciones de Tuslinks
 
@@ -767,7 +777,7 @@ Si llegaste al límite de direcciones nuevas en 24 horas, abre «Mis direcciones
 
 ### Formato que lee Tuslinks
 
-En la portada elegida, dentro de head, incluye un solo bloque como el siguiente. Es JSON estricto, sin comentarios ni claves repetidas. Omite secciones vacías, opciones descartadas y campos desconocidos. Todo el archivo es público, incluidos enlaces y etiquetas. No incrustes secretos, correos de alumnos, comprobantes, material restringido ni identificadores de cuenta. Para texto dinámico escapa < como \u003c dentro del JSON.
+En la portada elegida, dentro de head, incluye un solo bloque como el siguiente. Es JSON estricto, sin comentarios ni claves repetidas. Omite secciones vacías, opciones descartadas y campos desconocidos. Quien tenga acceso a la página podrá leer todo su HTML, incluidos enlaces y etiquetas. No incrustes secretos, correos de alumnos, comprobantes, material restringido ni identificadores de cuenta. Para texto dinámico escapa < como \u003c dentro del JSON.
 
 Ejemplo parcial de academia con publicación, medición, correo y alias solicitado. Va antes del cierre de head, que ya incluye el ejemplo. Usa mail solo si «Correos autorizados» está disponible. Si falta, propone password únicamente si el titular acepta una clave compartida. Sustituye los destinos de muestra por los confirmados, adapta los textos y elimina todo lo que no se pidió. Nunca entregues dominios de ejemplo.
 
@@ -855,19 +865,19 @@ Un solo dato inválido puede descartar toda su sección, incluso otras conexione
 
 1. Prueba el borrador. La demo no resuelve las rutas _tl/ ni crea alias. Si el objetivo es solo una demo, usa enlaces directos en su lugar. En la demo busca el dominio o «Enlaces» de la cabecera para abrir un destino externo. No ofrezcas material privado en la demo pública.
 
-2. Para conectar recursos nuevos, el titular revisa «Publicar» y los accesos. En «Botones de tu página» revisa cada destino. Para una dirección corta elige «Crear en Enlaces al publicar» o reutiliza un enlace compatible. Si el alias está ocupado, cámbialo o deja que Tuslinks lo genere. Si eliges «Publicar sin conectar», ese botón quedará sin destino. Revisa los adjuntos y confirma «Publicar sitio» o «Publicar cambios». Obtén las direcciones definitivas en Enlaces. Comprueba cada una después de publicar. Si algo no coincide, conserva el borrador. Corrige la propuesta en Studio → Código y archivos o pide al asistente un archivo corregido. Guarda otra versión y revisa la demo o la publicación antes de actualizarla.
+2. Para conectar recursos nuevos, el titular revisa «Publicar» y los accesos. Abre cada función por su nombre para revisar el destino. Para una dirección corta elige «Crear en Enlaces al publicar» o reutiliza un enlace compatible. Si el alias está ocupado, cámbialo o deja que Tuslinks lo genere. Si eliges «Publicar sin conectar», ese botón quedará sin destino. Revisa los adjuntos y confirma «Publicar sitio» o «Publicar cambios». Obtén las direcciones definitivas en Enlaces. Comprueba cada una después de publicar. Si algo no coincide, conserva el borrador. Corrige la propuesta en Studio → Código y archivos o pide al asistente un archivo corregido. Guarda otra versión y revisa la demo o la publicación antes de actualizarla.
 
-3. Para cursos de pago en el área privada usa private con mail cuando necesites retirar permisos individuales y el correo esté habilitado. Empieza con el correo del titular en el formulario si aún no hay alumnos. Si el acceso por correo está habilitado y has comprobado el pago en tu proveedor, abre Mis sitios → Contenido privado → Quién puede entrar → Correos autorizados. Añade el correo del alumno sin quitar los anteriores y pulsa «Guardar cambios». Para retirar un acceso, quita solo ese correo. Si es el único de la lista, sustitúyelo por uno que controles tú. Una lista vacía se rechaza y el permiso anterior sigue vigente. Pulsa «Guardar cambios», espera la confirmación y vuelve a abrir la lista para comprobarla. Al guardar un cambio se cierran las sesiones anteriores. Comprueba que el alumno retirado ya no pueda entrar. Verifica el rechazo antes del alta, la entrada autorizada y la retirada. Si necesita gestionar alumnos dentro de la web, valora una plataforma de cursos.
+3. Para retirar accesos individuales a un curso de pago, usa `publication.private.access` con `mail` si hay correo disponible. En `actions` declara el botón con `kind` igual a `private`, sin `access`. Empieza con el correo del titular en el formulario si aún no hay alumnos. Si el acceso por correo está habilitado y has comprobado el pago en tu proveedor, abre Mis sitios → Contenido privado → Quién puede entrar → Correos autorizados. Añade el correo del alumno sin quitar los anteriores y pulsa «Guardar cambios». Para retirar un acceso, quita solo ese correo. Si es el único de la lista, sustitúyelo por uno que controles tú. Una lista vacía se rechaza y el permiso anterior sigue vigente. Pulsa «Guardar cambios», espera la confirmación y vuelve a abrir la lista para comprobarla. Al guardar un cambio se cierran las sesiones anteriores. Comprueba que el alumno retirado ya no pueda entrar. Verifica el rechazo antes del alta, la entrada autorizada y la retirada. Si necesita gestionar alumnos dentro de la web, valora una plataforma de cursos.
 
 ### ¿Cómo vendo un curso y protejo los archivos con otra contraseña?
 
-Si vendes en otra web, un cupo basta para proteger el aula con la clave A y sus materiales con la clave B. Con una portada pública adicional en Tuslinks necesitas dos cupos. Cada publicación necesita una dirección y admite una sola área privada con permiso propio. Una subcarpeta del mismo paquete comparte el acceso del resto.
+Un cupo permite tener una portada pública con un aula privada, o un aula con clave A y materiales con clave B. Si necesitas los tres niveles en Tuslinks (portada pública, aula con A y materiales con B), usa dos publicaciones. Cada una necesita una dirección y admite una sola área privada con permiso propio.
 
 Comprueba tus cupos, direcciones y espacio. Una cuenta nueva no incluye publicación permanente. Mientras veas «Próximamente» no puedes contratar. Puedes guardar un borrador y revisar el diseño con una demo temporal. La entrega privada requiere una publicación.
 
 Un cupo con dos claves. En Mis sitios → Publicar → Acceso al sitio elige «Con contraseña» para el aula. Crea la clave A. Usa frases distintas de 15 a 256 caracteres para A y B. Mantén los materiales fuera del paquete de las clases.
 
-Si el HTML incluye un botón de acceso privado de Tuslinks, como titular conéctalo en «Botones de tu página» → «Añadir contenido privado». Si ya hay materiales, elige «Usar el contenido protegido actual» y revisa su permiso en Mis sitios → Contenido privado. Deja «Botón en tu página» en «Oculto» para evitar duplicarlo.
+Si el HTML incluye un botón de acceso privado de Tuslinks, abre la función por su nombre y elige «Añadir contenido privado». Si ya hay materiales, elige «Usar el contenido protegido actual» y revisa su permiso en Mis sitios → Contenido privado. Deja «Botón en tu página» en «Oculto» para evitar duplicarlo.
 
 Si el aula carece de ese botón, publícala primero con A. Como titular abre Mis sitios → Añadir contenido privado. En «Botón en tu página» cambia «Oculto» por una posición visible, por ejemplo «Encabezado».
 

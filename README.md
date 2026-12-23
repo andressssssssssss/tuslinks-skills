@@ -17,7 +17,7 @@ Para ese pedido, la primera pregunta es si quieres enlazar los sitios o reunir s
 3. [Videos, tiendas y reservas](skills/tuslinks/references/medios.md) — YouTube, Vimeo, MP4, WhatsApp, calendarios, CSS y JavaScript.
 4. [Configurar desde HTML](skills/tuslinks/references/one-tap.md) — tuslinks-config, acciones, QR, recepción, alias, campañas y medición.
 5. [Botones y aviso de cobro](skills/tuslinks/references/botones.md) — Integrado, flotante u oculto. Ejemplo de Marketing X y disponibilidad de mode.
-6. [Cursos y acceso privado](skills/tuslinks/references/accesos.md) — Contraseñas independientes, correos, materiales y entregas.
+6. [Contraseña para todo el sitio o solo una página](skills/tuslinks/references/accesos.md) — Elige ZIP o material aparte. Incluye código, pasos One Tap, cursos y correos.
 7. [Crear o rediseñar una web](skills/tuslinks/references/crear.md) — Contenido, marca, contactos, archivos, pruebas y entrega.
 8. [Manual de Tuslinks](skills/tuslinks/references/manual.md) — Consulta puntual de pasos, límites o errores de la cuenta.
 
@@ -35,6 +35,7 @@ También puedes [descargar esta versión de GitHub](https://github.com/andressss
 - [Cómo crear una página web con Tuslinks.co](examples/crear.md)
 - [Cómo crear una web con ChatGPT y Tuslinks](examples/chatgpt.md)
 - [Cómo crear una página de ventas con pagos externos](examples/ventas.md)
+- [Cómo proteger con contraseña una sola página](examples/dos-paginas.md)
 - [Cómo vender un curso con materiales privados](examples/cursos.md)
 - [Cómo preparar una carpeta privada con varios PDF](examples/materiales.md)
 - [Cómo compartir archivos con contraseña](examples/privados.md)
