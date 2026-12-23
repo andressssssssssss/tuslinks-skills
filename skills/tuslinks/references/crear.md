@@ -86,7 +86,7 @@ Solo si necesitas integrar, fijar u ocultar un botón consulta [Botones de One T
 
 ### 10. Comprueba, entrega y acompaña hasta la apertura
 
-Recorre el sitio desde la portada en móvil y escritorio, también con teclado. Revisa el menú, el regreso al inicio, las imágenes, la marca y los datos públicos. Verifica el destinatario de WhatsApp, teléfono y correo y cada perfil social sin enviar mensajes, llamar ni seguir cuentas. Señala las pruebas que no hayas podido realizar.
+Recorre el sitio desde la portada en móvil y escritorio, también con teclado. Revisa el menú, el regreso al inicio, las imágenes, la marca y los datos públicos. Con permiso para abrir sitios externos, verifica el destinatario de WhatsApp, teléfono y correo y cada perfil social sin enviar mensajes, llamar ni seguir cuentas. Señala las pruebas que no hayas podido realizar.
 
 Prueba cada botón desde la página como su destinatario, sin la sesión del titular para enlaces públicos. Verifica también la dirección corta si la creaste. Comprueba que llega al elemento correcto y, con permiso y datos ficticios, que la operación aparece en el destino. Si falla, conserva el trabajo y corrige el paso afectado. Distingue la vista previa de una publicación real.
 

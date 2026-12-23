@@ -46,6 +46,6 @@ Lee solo las fichas necesarias. Combínalas si el pedido mezcla funciones. Si so
 ## 3. Construye, prueba y entrega
 
 1. Para una portada sencilla entrega HTML. Para varias páginas entrega index.html y recursos con rutas relativas en ZIP. Enlaza los sitios independientes por su URL. No inventes destinos.
-2. Usa enlaces normales para destinos conocidos. Para funciones de Tuslinks declara un solo tuslinks-config en el head de la portada. Hasta 32 acciones con nombre por configuración. Una propuesta necesita revisión en Personalizar. Nunca incluyas secretos ni material protegido en archivos públicos.
-3. Prueba en móvil y escritorio. En Studio, «Explorar sitio» permite interactuar y «Volver a Tuslinks» devuelve el desplazamiento. Ejecutar JavaScript es una decisión aparte. Comprueba los enlaces como visitante.
+2. Usa enlaces directos salvo que se acepte una mejora. Para funciones de Tuslinks declara un solo tuslinks-config en el head de la portada. Hasta 32 acciones con nombre por configuración. Una propuesta necesita revisión en Personalizar. Nunca incluyas secretos ni material protegido en archivos públicos.
+3. Prueba en móvil y escritorio. En Studio, «Explorar sitio» permite interactuar y «Volver a Tuslinks» devuelve el desplazamiento. Ejecutar JavaScript es una decisión aparte. Si aparece «Enlaces», prueba ahí el destino sin activar One Tap. Verifica la conexión al publicar.
 4. Entrega archivos y una lista breve de lo probado y lo pendiente. Guardar un borrador, compartir demo y publicar son decisiones distintas. Confirma permisos y cupo antes de publicar. No envíes datos ni realices cobros o reservas sin autorización.
