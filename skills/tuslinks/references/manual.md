@@ -839,6 +839,8 @@ La exclusión de medición no restringe el acceso al contenido. Si tu aplicació
 
 Solo en shortlink externo y si el titular lo acepta, conversions admite true. Confirma antes que cada destino puede conservar tl_click y ejecutar el código de Medición al completar la acción. Requiere permiso al crear el alias. Eventos lead, sale, signup, booking, contact. Una señal por salida durante 24 horas. Si no se puede instalar, omite el campo y explica que habrá aperturas y salidas. Ninguna señal prueba el pago.
 
+Para elegir Integrado, Flotante u Oculto en avisos y enlaces, consulta [Botones de One Tap](botones.md). Disponible en el laboratorio. Ocultar conserva el destino.
+
 ### Del archivo a la visita
 
 Un solo dato inválido puede descartar toda su sección, incluso otras conexiones de actions o la protección propuesta en publication. Revisa cada sección completa y confirma siempre los permisos en Tuslinks. Antes de entregar, vuelve a leer el bloque del archivo final y compara cada clave con la lista de su sección y su tipo. Comprueba que cada conexión tenga una ruta literal del tipo correcto, preferiblemente en la misma pestaña, y que ningún documento privado esté dentro del paquete público. Si puedes ejecutar comprobaciones, valida las listas de campos y el JSON, además de la sintaxis del HTML. Corrige lo que falle en el archivo y vuelve a probar.

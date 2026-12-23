@@ -4,6 +4,7 @@ Documentación para asistentes y creadores de sitios en [Tuslinks.co](https://tu
 
 - [Skill oficial](skills/tuslinks/SKILL.md)
 - [Manual](skills/tuslinks/references/manual.md)
+- [Botones de One Tap · laboratorio](skills/tuslinks/references/botones.md)
 - [Capacidades y combinaciones](skills/tuslinks/references/capacidades.md)
 
 ## Cómo empezar

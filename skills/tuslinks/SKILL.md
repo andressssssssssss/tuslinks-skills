@@ -15,6 +15,8 @@ Para cursos y materiales privados ve directamente al apartado indicado a continu
 
 Consulta solo los temas necesarios del manual. Para cursos, carpetas o varios niveles de acceso busca «¿Cómo vendo un curso y protejo los archivos con otra contraseña?» en «Ajustes desde tu HTML». Para los campos de configuración y el ejemplo HTML busca «Cómo preparar las funciones de Tuslinks» en el anexo técnico. Si falta la referencia necesaria, pide el manual del ZIP o el texto completo de «Copiar skill».
 
+Solo si necesitas integrar, fijar u ocultar un botón consulta [Botones de One Tap](references/botones.md). Comprueba que Studio ofrece «Mostrar botón» antes de usar mode.
+
 Antes de ofrecer una publicación, confirma el cupo y el estado de la cuenta. Puedes guardar hasta 5 borradores con 30 MB en total y compartir demos temporales. Empiezas sin cupos de publicación permanente. En Mis sitios consulta los indicadores de borradores, cupos y espacio para saber qué límite alcanzaste. La contratación está cerrada. En Pagos puedes comparar paquetes. Al intentar contratar verás «Próximamente». No se pide tarjeta, no se genera un pedido ni se activa una suscripción.
 
 ## Sigue estos pasos en orden
