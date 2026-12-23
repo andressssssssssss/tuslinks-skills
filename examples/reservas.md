@@ -4,6 +4,8 @@
 
 Quiero que primera consulta y seguimiento abran sus horarios en mi agenda.
 
+Antes de generar, sigue el descubrimiento de la skill. Omite las preguntas ya resueltas.
+
 ## Preparación
 
 Define las duraciones en la agenda y comparte el enlace público de cada servicio. Si solo hay un selector general, usa una acción para elegir servicio.

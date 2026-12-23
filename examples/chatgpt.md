@@ -4,6 +4,8 @@
 
 Quiero renovar mi web para Tuslinks. Pregúntame una cosa a la vez y conserva mis enlaces vigentes.
 
+Antes de generar, sigue el descubrimiento de la skill. Omite las preguntas ya resueltas.
+
 ## Preparación
 
 Comparte con tu asistente la skill oficial o su texto. Sirve también para otros asistentes que lean instrucciones. Indica qué textos, colores e imágenes puedes reutilizar.

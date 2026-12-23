@@ -108,13 +108,13 @@ En «Añadir contenido privado» puedes adjuntar una web con varias páginas o v
 
 Como titular abre Mis sitios → Recibir archivos → Crear y copiar enlace. Cualquiera con esa dirección puede enviar un archivo de hasta 30 MB si queda espacio, aunque el botón esté dentro del aula. No lo uses como prueba de matrícula. Pide al remitente que guarde su comprobante privado. Quien lo posea puede consultar la entrega y descargar la respuesta.
 
-Actualiza la lista, acepta el envío y elige «Responder con archivo». Hay una respuesta por envío. «Cerrar enlace» detiene las nuevas entregas y conserva las anteriores. Antes de cerrar, prueba el circuito con un archivo ficticio y vuelve a abrir su comprobante tras el cierre. Si se pierde, no prometas recuperarlo ni publiques una respuesta privada.
+En «Envíos» pulsa «Descargar» para revisar el archivo. Los archivos recibidos, incluso los pendientes, y tus respuestas ocupan espacio en el sitio y en tu cuenta. Para responder, acepta el envío y elige «Responder con archivo». Hay una respuesta por envío. «Cerrar enlace» detiene las nuevas entregas y conserva las anteriores. Prueba con un archivo ficticio y vuelve a abrir su comprobante tras el cierre. Si se pierde, no prometas recuperarlo ni publiques una respuesta privada.
 
 ### ¿Cómo integro una agenda, un formulario o una página en otra web?
 
 En una demo prueba el enlace HTTPS desde la cabecera. Si faltan destinos, pon el enlace esencial al principio del HTML y verifica que aparece. Para comprobar la inserción o un formulario externo usa la publicación interactiva. Prueba una reserva autorizada, comprueba la cita en la agenda, cancélala y comprueba que vuelve a quedar libre. Si el proveedor rechaza la inserción ofrece su enlace público.
 
-Para mostrar una publicación abierta en otra web, usa Gestionar → Copiar código de inserción. Al recargar muestra la versión publicada. Si la pausas o restringes deja de mostrarse. Para que el visitante entre con permiso usa un enlace al destino protegido. Una sección copiada por separado no se actualiza con el original.
+Para mostrar una publicación abierta en otra web, usa Gestionar → Insertar en otra web. Al recargar muestra la versión publicada. Si la pausas o restringes deja de mostrarse. Para que el visitante entre con permiso usa un enlace al destino protegido. Una sección copiada por separado no se actualiza con el original.
 
 ### ¿Cómo mantengo un QR impreso al cambiar de sitio o dominio?
 
@@ -182,7 +182,7 @@ Para tu asistente, elige la versión en Studio y descarga la web multipágina co
 
 «Duplicar» parte del último borrador guardado. «Restaurar versión» recupera el contenido elegido. En ambos casos revisa por separado material privado, permisos, entregas y destinos en Ajustes de publicación. No supongas que vuelven a la fecha de la versión. Antes de borrar versiones exporta los informes que necesites y guarda las notas pertinentes.
 
-En «Botones de tu página», «Publicar sin conectar» permite quitar una conexión sin borrar su recurso. Quitar el botón o pausar el sitio no basta para cerrar la recepción. Usa «Cerrar enlace» y prueba la dirección directa. Si creas otra recepción, selecciónala de nuevo en Ajustes de publicación.
+En «Botones de tu página», «Publicar sin conectar» permite quitar una conexión sin borrar su recurso. Quitar el botón o pausar el sitio no basta para cerrar la recepción. Usa «Cerrar enlace» y prueba la dirección directa. Si pegaste el enlace anterior en tu HTML, reemplázalo. Si conectaste el botón al publicar, ve a «Editar» y abre «Ajustes de publicación» o «Publicar». En «Botones de tu página» elige «Usar la recepción abierta». Revisa el borrador antes de publicar los cambios.
 
 ### ¿Qué debo conservar antes de una mudanza o una reducción de cupos?
 
@@ -210,6 +210,8 @@ En el manual interactivo, abre «Crear con tu IA» y pulsa «Copiar skill». Peg
 Puedes empezar con «Quiero una web para mi pastelería y recibir pedidos por WhatsApp». No necesitas saber programar ni conectar tu cuenta de Tuslinks.
 
 La skill le pide al asistente que revise qué aplicaciones puede usar en el chat y haga por ti todo lo que le hayas autorizado. Si hace falta conectar una aplicación, revisa el permiso en su pantalla oficial. No pegues contraseñas, códigos ni fichas de clientes en el chat.
+
+Si quieres reunir varios sitios, empieza por aclarar si quieres enlazarlos desde una portada o combinar sus contenidos. Después vienen el proyecto, el público, el objetivo, la marca, las páginas, el contacto, los servicios, la privacidad y la entrega. Omite lo que ya hayas contado.
 
 El asistente te hará una pregunta cada vez. Si necesitas otro servicio, comprobará primero si te sirve algo que ya usas o que viene con tu correo o móvil. Para identificarlo puedes decir «Uso Gmail» sin dar tu dirección.
 
@@ -264,7 +266,11 @@ La demo sirve para revisar el diseño. Para una reserva externa busca el dominio
 
 ### 2. Confirma lo que vas a publicar
 
+En el laboratorio, abre un aviso o una conexión y busca «Mostrar botón». Integrado usa el diseño de la página, Flotante permanece visible al desplazarte y Oculto conserva el destino. La guía de botones del ZIP explica cómo prepararlos en el HTML.
+
 Para un sitio nuevo necesitas cupo y dirección. Abre «Publicar». Revisa la dirección, quién podrá entrar, la bienvenida, la visibilidad en buscadores y cualquier fecha de pausa en hora de Colombia. Ocultar el sitio a buscadores no restringe la entrada. Revisa también la página de error del paquete en Studio.
+
+En la primera publicación con varias conexiones, acepta los enlaces y QR recomendados o pulsa «Ver y editar destinos». «Continuar sin conexiones» conserva los enlaces directos. Decide cada permiso opcional o pulsa «Ahora no». En «Personalizar», abre las funciones configuradas, desactivadas o por decidir y elige una para editarla. Al desactivar un enlace se desactiva también su QR. En «Revisar publicación» comprueba qué botones quedarán sin destino y cambia las opciones que quieras. El aviso y la fecha propuesta requieren «Usar aviso» y «Usar fecha».
 
 En «Botones de tu página» revisa cada destino. Para una dirección corta elige «Crear en Enlaces al publicar» o reutiliza un enlace compatible. Si el alias está ocupado, cámbialo o deja que Tuslinks lo genere. Si eliges «Publicar sin conectar», ese botón quedará sin destino.
 
@@ -436,7 +442,7 @@ Cambiar el proyecto original no actualiza la copia de Tuslinks. Conserva una cop
 
 ### ¿Cómo reviso el sitio sin cambiar lo que ve el público?
 
-En Mis sitios, elige «Abrir Studio». Prueba «Ver en móvil», «Ver en escritorio» y «Ampliar vista previa». Si aparecen «Probar JavaScript» o «Probar navegación», úsalos solo con código de confianza. Prueba también los enlaces internos en la demo.
+En Mis sitios, elige «Editar» para abrir Studio. Prueba «Ver en móvil», «Ver en escritorio» y «Ampliar vista previa». Si aparecen «Probar JavaScript» o «Probar navegación», úsalos solo con código de confianza. Prueba también los enlaces internos en la demo.
 
 «Cambiar archivo» permite elegir otro archivo, cargar una carpeta como web o colección o pegar HTML. Para conservar los enlaces individuales de una colección, reemplaza cada archivo dentro de ella. Guarda antes cualquier edición que quieras conservar. «Guardar borrador» o Ctrl + S (⌘ + S en Mac) conserva los cambios sin actualizar la versión compartida.
 
@@ -494,13 +500,13 @@ La papelera no se vacía automáticamente. Gestionar → Eliminar definitivament
 
 Guarda el borrador y elige «Compartir demo» en Mis sitios o Studio. Revisa «Acceso a la demo» y los comentarios que proponga el archivo. Si eliges «Sin contraseña», cualquiera con el enlace o el QR podrá entrar. Si usas contraseña, escríbela en Tuslinks y envíala por separado.
 
-Pulsa «Crear enlace de demo» y luego «Copiar enlace de demo» o «QR de demo» → «Descargar PNG». Abre el enlace en otra pestaña y comprueba el contenido y el acceso antes de enviarlo. El enlace dura hasta 24 horas. La fecha de vencimiento se muestra en hora de Colombia.
+Pulsa «Crear enlace de demo». Revisa la versión y el acceso con «Ver como visitante». Para comprobar la contraseña usa una sesión sin acceso previo. Después elige «Copiar enlace» o «QR» → «Descargar PNG». El enlace dura hasta 24 horas. La fecha de vencimiento se muestra en hora de Colombia.
 
 ### ¿Cómo cambio el contenido, la contraseña o el enlace?
 
-En «Gestionar demo», «Actualizar esta demo» muestra la nueva versión guardada y conserva el enlace, el QR y la fecha de vencimiento. Si solo cambias las condiciones de entrada, usa «Guardar acceso de la demo».
+En «Gestionar demo», «Actualizar esta demo» muestra la nueva versión guardada y conserva el enlace, el QR y la fecha de vencimiento. Para cambiar solo el acceso, pulsa la fila del acceso vigente, elige el nuevo modo y pulsa «Guardar acceso de la demo».
 
-Cambiar de enlace → Reemplazar enlace crea otro enlace con un plazo nuevo e invalida el anterior y su QR. «Revocar enlace» cierra la demo de inmediato. Al vencer o revocarla, conservas el borrador. Las copias que ya se hayan descargado siguen en manos de sus destinatarios.
+En «Más opciones», «Reemplazar enlace» crea otro enlace con un plazo nuevo e invalida el anterior y su QR. En ese mismo menú, «Revocar enlace» cierra la demo tras confirmar. Al vencer o revocarla, conservas el borrador. Las copias que ya se hayan descargado siguen en manos de sus destinatarios.
 
 ### ¿Puedo enviar una página o un archivo concreto?
 
@@ -512,7 +518,7 @@ El enlace directo no limita el acceso al resto del sitio o la colección. Si qui
 
 Activa «Permitir comentarios» al crear el enlace. Quienes tengan acceso pueden usar «Comentar» o «Responder» y leer los mensajes. El comentario admite hasta 2.000 caracteres y el nombre opcional hasta 45. Los nombres no se verifican. Evita datos privados.
 
-Abre «Ver comentarios» en Mis sitios o «Historial de comentarios» en «Gestionar demo». Usa «Responder en la demo» si sigue activa. Tras actualizarla, las notas anteriores quedan en el historial mientras conserves esa versión.
+Abre «Ver comentarios» en Mis sitios o «Historial de comentarios» en «Gestionar demo». Si la demo actual tiene los comentarios desactivados, busca el historial en «Más opciones». Usa «Responder en la demo» si sigue activa. Tras actualizarla, las notas anteriores quedan en el historial mientras conserves esa versión.
 
 <!-- tema cuenta -->
 ## Cuenta y seguridad
@@ -600,7 +606,7 @@ Como titular, usa «Compartir para comentar». Quienes entren por ese enlace pod
 
 ### ¿Puedo insertar la página en otra web?
 
-En una publicación abierta elige «Copiar código de inserción» y pega el código donde la otra web admita contenido incrustado. Al recargar se mostrará la versión publicada en esa dirección. Al pausar o restringir el sitio dejará de mostrarse allí.
+En una publicación abierta elige «Insertar en otra web» y pega el código donde la otra web admita contenido incrustado. Al recargar se mostrará la versión publicada en esa dirección. Al pausar o restringir el sitio dejará de mostrarse allí.
 
 <!-- tema acceso -->
 ## Visitantes, contenido privado y entregas
@@ -609,7 +615,7 @@ En una publicación abierta elige «Copiar código de inserción» y pega el có
 
 Configura cada acceso por separado. Si eliges «Sin contraseña», cualquiera con el enlace o el QR puede entrar. Para restringirlo, usa una contraseña de 15 a 256 caracteres y compártela por otro medio. El navegador puede conservar el acceso hasta 24 horas, mientras el enlace siga vigente. Cambiar la contraseña cierra el acceso anterior.
 
-En «Personalizar acceso» puedes ajustar la bienvenida a tu marca. Comprueba la pantalla desde una sesión sin acceso previo.
+En «Personalizar acceso» puedes elegir el título, el mensaje, el logotipo y el estilo de la bienvenida. La demo y la publicación se configuran por separado. Comprueba cada una desde una sesión sin acceso previo. El material privado tiene su propia puerta de acceso.
 
 ### ¿Puedo ocultar mi sitio en los buscadores?
 
@@ -635,7 +641,7 @@ El enlace directo también exige permiso. Ocultar el botón solo cambia su visib
 
 ### ¿Puedo cobrar por mi trabajo?
 
-En «Aviso de cobro» puedes mostrar en tu publicación un botón de hasta 48 caracteres. Elige un enlace HTTPS público de hasta 1.024 caracteres o un número de WhatsApp con el signo + y de 8 a 15 dígitos, incluido el indicativo de país. El pago se acuerda fuera de Tuslinks. Compruébalo antes de dar acceso o entregar archivos.
+En «Aviso de cobro» puedes mostrar un botón con texto visible. Máximo 48 unidades. Algunos emojis ocupan dos o más. Elige un enlace HTTPS público de hasta 1.024 caracteres o un número de WhatsApp con el signo + y de 8 a 15 dígitos, incluido el indicativo de país. El pago se acuerda fuera de Tuslinks. Compruébalo antes de dar acceso o entregar archivos.
 
 Para enseñar una muestra, abre Mis sitios → Gestionar → Aviso de cobro. Personaliza el texto, por ejemplo «Solicitar esta web». Aparece al pie de la publicación. Si muestras también el botón de Contenido privado, los dos comparten la posición que elijas allí. Si tu HTML ya tiene un botón de acceso, puedes dejar el de Tuslinks oculto.
 
@@ -645,7 +651,7 @@ Tras comprobar el pago, selecciona «Ocultar aviso». El acceso privado y la pau
 
 Como titular, abre «Recibir archivos» en Mis sitios y pulsa «Crear y copiar enlace». Quien lo tenga puede enviarte un archivo de hasta 30 MB si queda espacio. Cada persona debe conservar su comprobante privado para consultar su envío y descargar la respuesta.
 
-Acepta el envío para usar «Responder con archivo». Aceptarlo no lo publica. «Cerrar enlace» impide nuevos envíos y conserva los recibidos. Rechazar y eliminar borra el archivo y su respuesta de forma permanente.
+Solo el titular puede abrir la bandeja. En «Envíos» pulsa «Descargar» junto al archivo, incluso si sigue pendiente. Acepta el envío para usar «Responder con archivo». Aceptarlo no lo publica. En Almacenamiento → Qué ocupa espacio → Contenido privado y envíos se suman los archivos recibidos y las respuestas. «Cerrar enlace» conserva los envíos. «Rechazar y eliminar» borra el archivo y su respuesta de forma permanente y libera ese espacio.
 
 <!-- tema dominios -->
 ## Direcciones y dominios
@@ -745,6 +751,8 @@ En Mi cuenta → Privacidad y datos, «Descargar mis datos» genera un archivo J
 
 <!-- anexo técnico -->
 
+Diseña el botón dentro del HTML con el texto, los colores y la ubicación de la marca. Para abrir material privado desde la portada, usa `<a href="./_tl/material">Abrir materiales</a>` y declara `"material":{"kind":"private"}` en actions de tuslinks-config. En otras páginas ajusta la ruta relativa. El titular lo conecta al publicar en «Botones de tu página». Deja «Botón en tu página» en «Oculto» para que la barra no repita el acceso. La demo muestra el diseño, pero no conecta ese botón.
+
 ## Cómo preparar las funciones de Tuslinks
 
 Elige solo lo necesario. Si basta un enlace público, usa el destino directo. Si necesita un botón que Tuslinks conecte al publicar, genera tú las propuestas. No pidas al usuario que escriba JSON, cree antes los alias o vuelva al chat para pegarlos. La persona revisa las decisiones en Tuslinks. Antes de depender de la publicación aclara si dispone de cupo, si es titular y si tiene habilitados los servicios necesarios.
@@ -814,7 +822,7 @@ publication es un objeto opcional. Se conservan los ajustes existentes. No deduz
 - access — password, mail, capture. password protege con clave, mail restringe a una lista, capture admite a cualquiera que verifique su correo. Omitir para una portada pública nueva.
 - welcome — solo junto con access. Hasta 32768 bytes UTF-8 del objeto JSON completo. Ejemplo {"title":"Entrada al taller","theme":"sky"}. Admite title, body, url HTTPS pública, logo PNG estático de hasta 660 × 240 px en base64 sin prefijo, logoAlt solo con logo y theme (lime, sky, rose, sand), font (sans, serif, mono), spacing (normal, compact, roomy), align (left, center).
 - notice — por ejemplo {"kind":"link","target":"https://pago.example.org/clase","label":"Pagar clase"} o kind whatsapp con target de signo + y 8 a 15 dígitos internacionales sin cero inicial. label es obligatorio, sin < ni > y de hasta 48 unidades UTF-16. Revisar «Usar aviso». Nunca abre el curso.
-- private — objeto con access (password, mail). Opcional bar con label de hasta 48 caracteres y position (right, left, header). Activar la barra aparte si se necesita. Evita duplicar el acceso del HTML.
+- private — objeto con access (password, mail). Opcional bar con label visible de hasta 48 unidades UTF-16 y position (right, left, header). Activar la barra aparte si se necesita. Evita duplicar el acceso del HTML.
 - notFound — ruta relativa de una página HTML existente del paquete. Comprobar la selección en Studio.
 
 actions admite de 1 a 32 nombres de 1 a 48 caracteres, letras minúsculas ASCII, cifras y guiones interiores. Cada valor lleva kind y solo los campos indicados. Debe haber al menos una referencia literal por nombre. Usa ./_tl/nombre en la raíz y ../_tl/nombre desde una subcarpeta. Respeta la profundidad. Sin parámetros, fragmentos, download, archivos en conflicto, rutas absolutas ni base que las desvíe. Un mismo nombre puede repetirse en varias páginas.
@@ -839,9 +847,9 @@ La exclusión de medición no restringe el acceso al contenido. Si tu aplicació
 
 Solo en shortlink externo y si el titular lo acepta, conversions admite true. Confirma antes que cada destino puede conservar tl_click y ejecutar el código de Medición al completar la acción. Requiere permiso al crear el alias. Eventos lead, sale, signup, booking, contact. Una señal por salida durante 24 horas. Si no se puede instalar, omite el campo y explica que habrá aperturas y salidas. Ninguna señal prueba el pago.
 
-Para elegir Integrado, Flotante u Oculto en avisos y enlaces, consulta [Botones de One Tap](botones.md). Disponible en el laboratorio. Ocultar conserva el destino.
-
 ### Del archivo a la visita
+
+Solo si Studio ofrece «Mostrar botón», consulta la guía de laboratorio references/botones.md para elegir Integrado, Flotante u Oculto en avisos y enlaces. Ocultar conserva el destino. Puedes descargar la guía dentro del ZIP de Tuslinks.
 
 Un solo dato inválido puede descartar toda su sección, incluso otras conexiones de actions o la protección propuesta en publication. Revisa cada sección completa y confirma siempre los permisos en Tuslinks. Antes de entregar, vuelve a leer el bloque del archivo final y compara cada clave con la lista de su sección y su tipo. Comprueba que cada conexión tenga una ruta literal del tipo correcto, preferiblemente en la misma pestaña, y que ningún documento privado esté dentro del paquete público. Si puedes ejecutar comprobaciones, valida las listas de campos y el JSON, además de la sintaxis del HTML. Corrige lo que falle en el archivo y vuelve a probar.
 

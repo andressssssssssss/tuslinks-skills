@@ -4,6 +4,8 @@
 
 Quiero crear una página web con tuslinks.co.
 
+Antes de generar, sigue el descubrimiento de la skill. Omite las preguntas ya resueltas.
+
 ## Preparación
 
 Empieza por lo que ofreces y la acción principal del visitante. Si ya tienes una web, comparte su dirección pública para trabajar sobre una copia.
