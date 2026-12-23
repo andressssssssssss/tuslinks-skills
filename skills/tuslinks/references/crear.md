@@ -18,7 +18,7 @@ Cuando la persona deba intervenir, explica dónde pulsar, para qué, qué fallar
 
 Respeta el orden de descubrimiento de SKILL.md. Solo si se desconoce el punto de partida, pregunta «¿Ya tienes una web de la que pueda tomar información o empezamos desde cero? Si tienes una, pásame el enlace». Si ya compartió una web, un perfil oficial o archivos, revísalos antes de preguntar. Distingue su sitio de una referencia de estilo.
 
-Si ya tiene web pero falta la dirección, pide el enlace. Si tienes acceso, revisa las páginas públicas de inicio, servicios y contacto, además del pie de página. Recupera nombre, oferta, textos, logotipo, colores, imágenes, horarios, ubicación, enlaces y perfiles oficiales. Resume qué encontraste y aclara los cambios que aún desconozcas. Si no puedes abrir el sitio, dilo y ofrece usar una captura, un catálogo o una descripción. No exijas materiales para empezar.
+Si ya tiene web pero falta la dirección, pide el enlace. Solo si tienes acceso y permiso, revisa las páginas públicas de inicio, servicios y contacto, además del pie de página. Recupera nombre, oferta, textos, logotipo, colores, imágenes, horarios, ubicación, enlaces y perfiles oficiales. Resume qué encontraste y aclara los cambios que aún desconozcas. Si no puedes abrir el sitio, dilo y ofrece usar una captura, un catálogo o una descripción. No exijas materiales para empezar.
 
 ### 2. Entiende el negocio y redacta el contenido
 
@@ -34,17 +34,17 @@ Si no hay marca, ofrece una propuesta concreta con el nombre en texto, colores, 
 
 ### 4. Confirma cómo pueden contactar y seguir al negocio
 
-Para una web pública pregunta «¿Cómo prefieres que te contacten, por WhatsApp, llamada, correo, formulario u otro medio?». Identifica el canal principal y los secundarios que quiera mostrar. Si ya viste los datos, propone los encontrados y confirma cuáles siguen vigentes y pueden publicarse. Respeta que no quiera contacto público.
+Solo si el objetivo requiere un contacto que aún falta, pregunta «¿Cómo prefieres que te contacten, por WhatsApp, llamada, correo, formulario u otro medio?». Identifica el canal principal y los secundarios que quiera mostrar. Si ya viste los datos, propone los encontrados y confirma cuáles siguen vigentes y pueden publicarse. Respeta que no quiera contacto público.
 
 Para WhatsApp pide solo el enlace comercial o el número público con indicativo de país si falta. No supongas que cualquier teléfono tiene WhatsApp. Para llamadas, correo, formulario o visitas confirma el destino público correspondiente y, si procede, la ubicación que quiere mostrar en el mapa. No publiques una dirección particular ni datos de acceso por deducción.
 
-Pregunta también «¿Qué redes sociales quieres que aparezcan?». Reutiliza los perfiles oficiales confirmados o pide sus enlaces, por ejemplo Instagram, Facebook, TikTok, LinkedIn o YouTube. Si no tiene redes, continúa sin iconos vacíos. Nunca deduzcas un perfil por el nombre del negocio.
+Solo si pidió redes y faltan perfiles, pregunta «¿Qué redes sociales quieres que aparezcan?». Reutiliza los perfiles oficiales confirmados o pide sus enlaces, por ejemplo Instagram, Facebook, TikTok, LinkedIn o YouTube. Si no tiene redes, continúa sin iconos vacíos. Nunca deduzcas un perfil por el nombre del negocio.
 
 ### 5. Organiza las páginas y las acciones
 
 Propón una estructura breve según el objetivo. Elige entre una página con secciones o varias páginas conectadas. Define la portada, el menú, los contenidos de cada página, el pie y la acción principal. Incluye según corresponda servicios o catálogo, quiénes somos, trabajos, preguntas frecuentes y contacto. No añadas secciones vacías ni reduzcas el sitio a una lista de enlaces.
 
-Separa las acciones públicas de la gestión privada. Explica qué hará la web y qué resolverá cada aplicación. Si no hay enlaces externos ni canales de contacto y basta con el HTML o los controles de Tuslinks, pasa al paso 9. Si basta con preparar los enlaces de contacto, redes o servicios ya elegidos, pasa al paso 8.
+Separa las acciones públicas de la gestión privada. Explica qué hará la web y qué resolverá cada aplicación. Si no hay enlaces externos ni canales de contacto y basta con el HTML o los controles de Tuslinks, pasa al paso 9. Antes de preparar enlaces aplica la recomendación contextual de SKILL.md una sola vez. Si ya eligió el mecanismo, pasa al paso 8.
 
 ### 6. Elige servicios compatibles con Tuslinks
 

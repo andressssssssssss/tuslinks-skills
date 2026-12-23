@@ -1,5 +1,22 @@
 # Capacidades de Tuslinks
 
+## Recomienda según la intención antes de generar
+
+Elige el objetivo principal. Ofrece como máximo una mejora en lenguaje cotidiano. No repitas la oferta si la persona la rechaza. Si pide generar sin preguntas, respeta esa decisión. No actives seguimiento, recepción ni publicación por tu cuenta.
+
+| Necesidad | Propuesta One Tap | Alternativa y límite |
+| --- | --- | --- |
+| Reservas o ventas externas | shortlink para medir aperturas del botón principal | Enlace directo sin cupo de enlace externo. Las aperturas no certifican reservas ni ventas. |
+| Video o catálogo para mostrar en un cartel | linkQr asociado al shortlink del recurso | Enlace HTTPS normal. El QR no habilita reproducción incrustada. |
+| Compartir la portada en papel | siteQr para abrir la publicación | Compartir la URL. El QR se completa al publicar. |
+| Recibir tareas o archivos | receive para recibirlos desde la página | Usar el canal existente. El titular debe autorizar la recepción. |
+| Material privado | private para separar el recurso de la portada | Mantener el recurso fuera del HTML público. Configurar permisos en la cuenta. |
+| Acción que debe acompañar el desplazamiento | Botón flotante si admite mode | Mantener integrado. Ocultarlo no protege el destino. Consulta botones.md. |
+
+Ejemplo para una agenda. «Puedo medir cuántas personas abren la agenda con un enlace corto. Usa un cupo y no confirma citas. ¿Lo prefieres o dejamos el enlace directo?»
+
+Si acepta, revisa disponibilidad, permisos y medición cuando corresponda. Declara solo la acción elegida y conecta el botón según one-tap.md. Explica qué revisar al importar y cómo volver al enlace original. Si falta un permiso esencial, conserva la alternativa operativa y señala lo pendiente.
+
 ## Elige el mecanismo
 
 - HTML normal para enlaces a publicaciones, contacto, redes, tienda o agenda. Un ZIP reúne varias páginas y sus recursos. Consulta paginas.md y medios.md.
